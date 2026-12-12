@@ -2,6 +2,8 @@
 
 [한국어](README.md) · **English**　|　Windows x64 · C# · WinForms · [MIT](LICENSE)
 
+**[Download Daldal.exe for Windows x64](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest/download/Daldal.exe)** · [Release notes and SHA-256](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest)
+
 **Pick up yesterday’s work right on your Windows desktop.**
 
 Daldal gives you ten independent desktop widgets. Put your calendar and tasks on the main display, then keep a sticky note and a world clock on the second. Drag any widget to move it, resize it along the grid, and lock the layout when it feels right.
@@ -13,7 +15,7 @@ Daldal gives you ten independent desktop widgets. Put your calendar and tasks on
 
 *Rendered with sample data. [Light theme](docs/widgets.png) · [Dark theme](docs/widgets-dark.png)*
 
-[In action](#in-action) · [Build and run](#build-and-run)
+[In action](#in-action) · [Get started](#get-started) · [Build from source](#build-from-source)
 
 ## In action
 
@@ -62,16 +64,11 @@ Select text and press `Ctrl+B` to make it bold. Open the `⋯` menu to change a 
 | Sticky notes, quick copy | Scroll through long notes, click a saved snippet to copy it or double-click its name to edit it. |
 | Bluetooth, notification center | Choose devices to display, connect earbuds, switch audio output, check battery levels and preview Windows notifications. |
 
-## Build and run
+## Get started
 
-The **app interface is in Korean**. Dates and attendance records use Korea Standard Time. The build targets 64-bit Windows and uses the .NET Framework 4.x C# compiler and Windows metadata at the paths in [Build.ps1](Build.ps1).
+On 64-bit Windows, save [Daldal.exe](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest/download/Daldal.exe) to a folder of your choice and run it. No installer or compiler is needed. To update, choose **종료** (Exit) in the tray menu before replacing the executable.
 
-Download or clone the repository and open PowerShell in the project directory.
-
-```powershell
-.\Build.ps1
-.\Daldal.exe
-```
+The executable is unsigned, so Windows may display a warning. The **app interface is in Korean**. Dates and attendance records use Korea Standard Time.
 
 1. Click the calendar icon in the system tray. Open **위젯 표시** (show widgets) and choose what to display.
 2. Drag an empty area of a widget to move it. Drag an edge or corner to resize it.
@@ -82,6 +79,15 @@ Download or clone the repository and open PowerShell in the project directory.
 ## Local data
 
 Daldal works without an account. It saves your layout, tasks, notes, habits and attendance records in `%LOCALAPPDATA%\Daldal`. Notes and attendance records are readable as plain text. Quick Copy encrypts saved snippets using your Windows user account. Keep the data folder and screenshots of personal notifications out of public issues.
+
+## Build from source
+
+The build targets 64-bit Windows and uses the .NET Framework 4.x C# compiler and Windows metadata at the paths in [Build.ps1](Build.ps1). Download or clone the repository and open PowerShell in the project directory.
+
+```powershell
+.\Build.ps1
+.\Daldal.exe
+```
 
 ## Code map
 

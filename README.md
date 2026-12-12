@@ -2,6 +2,8 @@
 
 **한국어** · [English](README.en.md)　|　Windows x64 · C# · WinForms · [MIT](LICENSE)
 
+**[Windows x64용 Daldal.exe 다운로드](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest/download/Daldal.exe)** · [릴리스 노트 및 SHA-256](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest)
+
 **어제 하던 일부터 오늘의 첫 체크까지, 바탕화면에서.**
 
 달달은 열 가지 위젯을 원하는 조합으로 꺼내 쓰는 Windows 앱입니다. 달력과 할 일은 주 모니터에, 메모와 시계는 보조 모니터에 놓아 보세요. 각 위젯은 따로 움직이고 가장자리를 끌면 격자에 맞춰 크기가 바뀝니다.
@@ -64,14 +66,9 @@
 
 ## 시작하기
 
-64비트 Windows에서 .NET Framework 4.x C# 컴파일러와 Windows 메타데이터가 필요합니다. [Build.ps1](Build.ps1)이 이 파일들의 위치를 지정합니다. 앱 화면은 한국어이며 날짜와 출퇴근 기록은 한국 시간을 기준으로 합니다.
+64비트 Windows에서 [Daldal.exe](https://github.com/taewy12345-netizen/Daldal-Widgets/releases/latest/download/Daldal.exe)를 원하는 폴더에 저장하고 실행하세요. 별도 설치나 컴파일은 필요 없습니다. 업데이트할 때는 트레이 메뉴에서 **종료**를 누른 뒤 실행 파일을 교체하세요.
 
-저장소를 내려받아 폴더에서 PowerShell을 열고 실행합니다.
-
-```powershell
-.\Build.ps1
-.\Daldal.exe
-```
+현재 실행 파일에는 코드 서명이 없어 Windows에서 경고가 표시될 수 있습니다. 앱 화면은 한국어이며 날짜와 출퇴근 기록은 한국 시간을 기준으로 합니다.
 
 1. 트레이의 달력 아이콘을 누르고 **위젯 표시**에서 필요한 항목만 켭니다.
 2. 위젯의 빈 곳을 끌어 옮기고, 가장자리나 모서리로 크기를 조절합니다.
@@ -82,6 +79,15 @@
 ## 데이터는 어디에 저장되나요?
 
 회원가입 없이 사용합니다. 배치, 할 일, 메모, 습관, 출퇴근 기록은 이 PC의 `%LOCALAPPDATA%\Daldal`에 저장됩니다. 메모와 출퇴근 기록 등은 일반 텍스트로 읽을 수 있고, 빠른 복사 문구는 Windows 사용자 계정으로 암호화합니다. 저장 폴더나 실제 알림이 보이는 화면을 이슈에 첨부하지 마세요.
+
+## 소스에서 직접 빌드하기
+
+64비트 Windows에서 .NET Framework 4.x C# 컴파일러와 Windows 메타데이터가 필요합니다. [Build.ps1](Build.ps1)이 이 파일들의 위치를 지정합니다. 저장소를 내려받아 폴더에서 PowerShell을 열고 실행합니다.
+
+```powershell
+.\Build.ps1
+.\Daldal.exe
+```
 
 ## 코드 살펴보기
 

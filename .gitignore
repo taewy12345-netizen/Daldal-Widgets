@@ -1,0 +1,16 @@
+# Only the desktop widget source, build inputs and documentation belong here.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/docs/
+/docs/*
+!/docs/widgets.png
+!/docs/widgets-dark.png
+!/Build.ps1
+!/Daldal.ico
+!/Daldal.manifest
+!/OneTaskBar-LICENSE.txt
+!/*.cs
+!/README.en.md

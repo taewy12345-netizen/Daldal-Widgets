@@ -13,17 +13,53 @@ Daldal gives you ten independent desktop widgets. Put your calendar and tasks on
 
 *Rendered with sample data. [Light theme](docs/widgets.png) · [Dark theme](docs/widgets-dark.png)*
 
-## Three ways to use Daldal
+[In action](#in-action) · [Build and run](#build-and-run)
 
-- **Start the day with unfinished tasks.** On a new day, the task widget opens **지난 할 일** (previous tasks) if anything is still open. Click `+` next to the items you want to carry forward. Type new tasks directly in the widget.
-- **Turn an early start into a habit.** Create a habit named `출근` (clock in). Clocking in before 8 a.m. Korea time checks it off for the day. Review your week or switch to a monthly or yearly heatmap.
-- **Keep useful text within reach.** Click a saved snippet to copy it or double-click its name to edit it. Keep longer thoughts in color-coded sticky notes and press `Ctrl+B` to highlight a key phrase in bold.
+## In action
+
+### Pick up where you left off
+
+If you have unfinished tasks, the widget opens **지난 할 일** (previous tasks) on a new day. Click `+` beside “Plan the weekend trip” on the left to bring it into today’s list on the right. Type new tasks directly at the bottom of the widget.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/usage/tasks-dark.png">
+  <img src="docs/usage/tasks.png" alt="Before and after moving the weekend trip planning task from yesterday’s list to today’s list">
+</picture>
+
+### Check off a habit when you clock in
+
+Create a habit named `출근` (clock in). Daldal checks it off automatically when you clock in before 8 a.m. Korea time. Compare Tuesday at 8:05 with Friday at 7:52 in the weekly tracker and attendance log.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/usage/clock-in-dark.png">
+  <img src="docs/usage/clock-in.png" alt="The attendance log and weekly tracker show a check for Friday’s 7:52 arrival and no check for Tuesday’s 8:05 arrival">
+</picture>
+
+### See a month of habits at a glance
+
+Darker green means you checked off more habits that day. Click a date to see the week it belongs to. Open the habit editor to rename a habit or archive one you’re taking a break from.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/usage/habits-dark.png">
+  <img src="docs/usage/habits.png" alt="A November habit heatmap beside the editor for a reading habit">
+</picture>
+
+### Color-code notes and highlight key details
+
+Select text and press `Ctrl+B` to make it bold. Open the `⋯` menu to change a note’s color or delete it. A preview lets you check which note you’re about to delete.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/usage/notes-dark.png">
+  <img src="docs/usage/notes.png" alt="A green sticky note with a bold heading for a weekend walk, its menu and a deletion confirmation with a preview">
+</picture>
+
+## Widgets at a glance
 
 | Widgets | What you can do |
 | --- | --- |
 | Calendar, world clock, progress bars | Check Korean holidays, compare daylight in Seoul and London, and see how much of the year, month and day has passed. |
 | Daily tasks, habit tracker, attendance | Carry tasks forward, track habits and record clock-in and clock-out times in CSV. |
-| Sticky notes, quick copy | Write and scroll through multiple notes, or copy frequently used snippets. |
+| Sticky notes, quick copy | Scroll through long notes, click a saved snippet to copy it or double-click its name to edit it. |
 | Bluetooth, notification center | Choose devices to display, connect earbuds, switch audio output, check battery levels and preview Windows notifications. |
 
 ## Build and run

@@ -8,6 +8,9 @@
 /docs/*
 !/docs/widgets.png
 !/docs/widgets-dark.png
+!/docs/usage/
+/docs/usage/*
+!/docs/usage/*.png
 !/Build.ps1
 !/Daldal.ico
 !/Daldal.manifest
